@@ -1,5 +1,7 @@
 "use client";
 
+import toast from "react-hot-toast";
+
 type BookingModalProps = {
   isOpen: boolean;
   onClose: () => void;
@@ -31,7 +33,7 @@ const BookingModal = ({
           className="space-y-5"
           onSubmit={(e) => {
             e.preventDefault();
-            alert("Ticket Booked Successfully!");
+            toast.success("Ticket Booked Successfully!");
             onClose();
           }}
         >

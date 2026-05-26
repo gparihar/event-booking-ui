@@ -17,7 +17,7 @@ const events = [
     date: "20 July 2026",
     location: "Delhi",
     image:
-      "https://images.unsplash.com/photo-1547347298-4074fc3086f0",
+      "football.png",
   },
   {
     title: "Movie Premiere",
